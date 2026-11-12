@@ -452,6 +452,12 @@
   .eco-grid {
     grid-template-columns: 1fr;
   }
+  .eco-card.eco-span-full {
+    grid-column: auto;
+  }
+}
+.eco-card.eco-span-full {
+  grid-column: 1 / -1;
 }
 .eco-card {
   background: #0d121f;
@@ -713,10 +719,13 @@
         <span style="color: var(--text-amber); font-weight: 700; font-size: 0.95rem;">
           SYSTEMS REFERENCE // THE DEVELOPER'S GRIMOIRE RUNBOOK
         </span>
-        <div style="display: flex; gap: 0.75rem; align-items: center;">
+        <div style="display: flex; gap: 0.65rem; align-items: center; flex-wrap: wrap;">
           <span style="font-size: 0.75rem; color: var(--text-dim);">VOLUME 1 ARCHITECTURE</span>
-          <a href="Applied_Cyber_Occultism_Developer_Grimoire_Cheatsheet.pdf" download class="btn-terminal" style="padding: 0.3rem 0.65rem; font-size: 0.72rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; background: rgba(56, 189, 248, 0.12); border: 1px solid var(--accent-cyan); color: var(--accent-cyan); border-radius: 3px; font-weight: 600;">
+          <a href="Applied_Cyber_Occultism_Developer_Grimoire_Cheatsheet.pdf" download class="btn-terminal" style="padding: 0.3rem 0.65rem; font-size: 0.72rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; background: rgba(56, 189, 248, 0.12); border: 1px solid var(--text-cyan); color: var(--text-cyan); border-radius: 3px; font-weight: 600;">
             <span>📥</span> GET 2-PAGE PRINTABLE CHEATSHEET (PDF)
+          </a>
+          <a href="https://ko-fi.com/sirleonarddaragan" target="_blank" rel="noopener" style="padding: 0.3rem 0.65rem; font-size: 0.72rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem; background: rgba(19, 195, 255, 0.1); border: 1px solid #13C3FF; color: #7dd3fc; border-radius: 3px; font-weight: 600;">
+            <span>☕</span> FUEL LAB (KO-FI)
           </a>
         </div>
       </div>
@@ -729,7 +738,7 @@
             <li><strong>Ring 3 (User Space):</strong> Narrative ego, discursive internal monologue, social identity.</li>
             <li><strong>Ring 1 (Device Drivers):</strong> Sensory gating filters, emotional cascades, thalamic routing.</li>
             <li><strong>Ring 0 (Kernel Space):</strong> Autonomic subcortical substrate, vagal brake, involuntary reflexes.</li>
-            <li><strong>Ring -1 (Hypervisor):</strong> The pre-informational substrate; reality rendering engine.</li>
+            <li><strong>Ring -1 (Ego / Kernel Hypervisor):</strong> Local pre-informational interface; sits above <em>Ring -2</em> (Sub-Symbolic Reality Hypervisor).</li>
           </ul>
         </div>
 
@@ -761,7 +770,7 @@
     <!-- Field Manual Companion Matrix -->
     <section class="reference-panel" style="margin-top: 2rem;">
       <div class="ref-header">
-        <span style="color: var(--accent-cyan); font-weight: 700; font-size: 0.95rem;">
+        <span style="color: var(--text-cyan); font-weight: 700; font-size: 0.95rem;">
           FIELD MANUAL COMPANION // CHAPTER & EXERCISE RUNBOOK MATRIX
         </span>
         <span style="font-size: 0.75rem; color: var(--text-dim);">DIRECT PRINT & EBOOK CROSS-REFERENCE</span>
@@ -794,8 +803,8 @@
               <td style="padding: 10px 12px; font-weight: 600; color: #fff;">MODULE 1 & 1.5: GNOSIS & WETWARE</td>
               <td style="padding: 10px 12px; color: var(--text-dim);">pp. 27–58</td>
               <td style="padding: 10px 12px;">Ex. 2 & 3: Thalamic Overload / Decoupling</td>
-              <td style="padding: 10px 12px; color: var(--accent-cyan);">0.1 Hz Resonant Vagal Pacer [F4]</td>
-              <td style="padding: 10px 12px; text-align: right;"><a href="vagal.html" style="color: var(--accent-cyan); text-decoration: none; font-weight: 600;">LAUNCH F4 →</a></td>
+              <td style="padding: 10px 12px; color: var(--text-cyan);">0.1 Hz Resonant Vagal Pacer [F4]</td>
+              <td style="padding: 10px 12px; text-align: right;"><a href="vagal.html" style="color: var(--text-cyan); text-decoration: none; font-weight: 600;">LAUNCH F4 →</a></td>
             </tr>
             <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
               <td style="padding: 10px 12px; font-weight: 600; color: #fff;">MODULE 2: ZERO-TRUST WARDS</td>
@@ -808,22 +817,22 @@
               <td style="padding: 10px 12px; font-weight: 600; color: #fff;">MODULE 3: SIGIL MECHANICS</td>
               <td style="padding: 10px 12px; color: var(--text-dim);">pp. 77–96</td>
               <td style="padding: 10px 12px;">Ex. 5: 5-Stage AOS Binary Compilation</td>
-              <td style="padding: 10px 12px; color: var(--accent-cyan);">SIGIL.EXE Compiler & Retinal Strobe [F1]</td>
-              <td style="padding: 10px 12px; text-align: right;"><a href="sigil.html" style="color: var(--accent-cyan); text-decoration: none; font-weight: 600;">LAUNCH F1 →</a></td>
+              <td style="padding: 10px 12px; color: var(--text-cyan);">SIGIL.EXE Compiler & Retinal Strobe [F1]</td>
+              <td style="padding: 10px 12px; text-align: right;"><a href="sigil.html" style="color: var(--text-cyan); text-decoration: none; font-weight: 600;">LAUNCH F1 →</a></td>
             </tr>
             <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
               <td style="padding: 10px 12px; font-weight: 600; color: #fff;">MODULE 4: DAEMONS (SERVITORS)</td>
               <td style="padding: 10px 12px; color: var(--text-dim);">pp. 97–116</td>
               <td style="padding: 10px 12px;">Ex. 6: Production Daemon Manifest & TTL</td>
-              <td style="padding: 10px 12px; color: var(--accent-cyan);">SERVITOR.EXE Manifest Generator [F2]</td>
-              <td style="padding: 10px 12px; text-align: right;"><a href="servitor.html" style="color: var(--accent-cyan); text-decoration: none; font-weight: 600;">LAUNCH F2 →</a></td>
+              <td style="padding: 10px 12px; color: var(--text-cyan);">SERVITOR.EXE Manifest Generator [F2]</td>
+              <td style="padding: 10px 12px; text-align: right;"><a href="servitor.html" style="color: var(--text-cyan); text-decoration: none; font-weight: 600;">LAUNCH F2 →</a></td>
             </tr>
             <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06); background: rgba(255, 255, 255, 0.02);">
               <td style="padding: 10px 12px; font-weight: 600; color: #fff;">MODULE 5: STOCHASTIC RESONANCE</td>
               <td style="padding: 10px 12px; color: var(--text-dim);">pp. 117–136</td>
               <td style="padding: 10px 12px;">Ex. 7: 78-Register Tarot Core Dump</td>
-              <td style="padding: 10px 12px; color: var(--accent-cyan);">TAROT_HEAP.DUMP Engine [F3]</td>
-              <td style="padding: 10px 12px; text-align: right;"><a href="tarot.html" style="color: var(--accent-cyan); text-decoration: none; font-weight: 600;">LAUNCH F3 →</a></td>
+              <td style="padding: 10px 12px; color: var(--text-cyan);">TAROT_HEAP.DUMP Engine [F3]</td>
+              <td style="padding: 10px 12px; text-align: right;"><a href="tarot.html" style="color: var(--text-cyan); text-decoration: none; font-weight: 600;">LAUNCH F3 →</a></td>
             </tr>
             <tr style="border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
               <td style="padding: 10px 12px; font-weight: 600; color: #fff;">MODULE 6: KERNEL PANICS</td>
@@ -844,7 +853,9 @@
     <div class="book-callout">
       <span>📖</span>
       <span>The Definitive Developer's Guide to Chaos Magick: <strong>Applied Cyber-Occultism</strong> by Sir Leonard Daragan.</span>
-      <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener">Available in Hardcover, Paperback & Kindle on Amazon</a>
+      <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener">Amazon Editions</a> ·
+      <a href="https://sirleonarddaragan.substack.com" target="_blank" rel="noopener">Substack</a> ·
+      <a href="https://ko-fi.com/sirleonarddaragan" target="_blank" rel="noopener">☕ Fuel Lab (Ko-fi)</a>
     </div>
     <div>System Status: <span style="color: var(--green-ok);">ALL SYSTEMS NOMINAL (4 MODULES ACTIVE)</span></div>
   </footer>
@@ -860,7 +871,7 @@
         <button onclick="closeCirModal()" style="background: transparent; border: none; color: #94a3b8; font-size: 1.5rem; cursor: pointer;">&times;</button>
       </div>
       <p style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.6; margin: 0;">
-        <strong>OPERATOR NOTICE:</strong> If you are experiencing cognitive feedback loops, autonomic tachycardia, ritual hyper-fixation, or intrusive intrusive ideation, execute the following three biological hardware interrupts immediately:
+        <strong>OPERATOR NOTICE:</strong> If you are experiencing cognitive feedback loops, autonomic tachycardia, ritual hyper-fixation, or intrusive ideation, execute the following three biological hardware interrupts immediately:
       </p>
       
       <div style="display: flex; flex-direction: column; gap: 12px;">
@@ -927,7 +938,7 @@
       <div>
         <div class="eco-header-eyebrow">CODEX PRESS // DISTRIBUTED SYSTEMS &amp; ARCHIVE FOLIOS</div>
         <div class="eco-header-title">◈ THE DARAGAN CODEX CONSTELLATION</div>
-        <div class="eco-header-desc">Four sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
+        <div class="eco-header-desc">Five sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
       </div>
       <button class="eco-close-btn" onclick="closeEcosystemModal()" title="Close">&times;</button>
     </div>
@@ -962,7 +973,7 @@
       <!-- Volume 2: The Cybernetic Red Book -->
       <div class="eco-card">
         <div class="eco-card-header">
-          <div class="eco-tag">WESTERN CYBERNETICS // VOL 1</div>
+          <div class="eco-tag">STANDALONE CODEX // HARDCOVER &amp; KINDLE</div>
           <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
         </div>
         <div class="eco-card-title">The Cybernetic Red Book</div>
@@ -1033,6 +1044,32 @@
           </a>
           <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
             <span>📖</span> Manual
+          </a>
+        </div>
+      </div>
+
+      <!-- Volume 5: Ring -2 Case Files -->
+      <div class="eco-card eco-span-full">
+        <div class="eco-card-header">
+          <div class="eco-tag">RING -2 CASE FILES // SPECIAL MASTER RECEIVERSHIP</div>
+          <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
+        </div>
+        <div class="eco-card-title">Ring -2 Case Files: Default Judgment</div>
+        <div class="eco-card-sub">The Arcane Liquidator — Book 1 &middot; DIFC Special Master Evidence Terminal</div>
+        <p class="eco-card-desc">
+          Interactive forensic litigation runtime implementing the Cairo Concordat of 1923, Mashriqi/Maghribi Abjad covenant verification (&#x2211;=104), 0.100 Hz vagal telemetry replay (38:14 &rarr; 03:22), and the $421.84M Sebas Vance liquidation docket. Case 02 (<em>Paradeplatz &amp; Lake Zurich</em>) is marked Under Development / Coming Soon.
+        </p>
+        <div class="eco-card-pills">
+          <span>DIFC Receivership</span>
+          <span>Abjad &#x2211;=104</span>
+          <span>0.100 Hz Telemetry</span>
+        </div>
+        <div class="eco-card-actions">
+          <a href="https://sirleonarddaragan.github.io/ring-minus-two/" target="_blank" rel="noopener" class="eco-btn-run">
+            <span>⚡</span> DIFC Terminal
+          </a>
+          <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
+            <span>📖</span> Amazon Catalog
           </a>
         </div>
       </div>

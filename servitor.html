@@ -481,6 +481,12 @@
   .eco-grid {
     grid-template-columns: 1fr;
   }
+  .eco-card.eco-span-full {
+    grid-column: auto;
+  }
+}
+.eco-card.eco-span-full {
+  grid-column: 1 / -1;
 }
 .eco-card {
   background: #0d121f;
@@ -782,9 +788,9 @@
     <section class="panel">
       <div class="panel-header">
         <div class="editor-tabs">
-          <button class="editor-tab active" onclick="setTab('yaml')">DAEMON.YAML</button>
-          <button class="editor-tab" onclick="setTab('json')">MANIFEST.JSON</button>
-          <button class="editor-tab" onclick="setTab('systemd')">SERVITOR.SERVICE</button>
+          <button class="editor-tab active" onclick="setTab('yaml', this)">DAEMON.YAML</button>
+          <button class="editor-tab" onclick="setTab('json', this)">MANIFEST.JSON</button>
+          <button class="editor-tab" onclick="setTab('systemd', this)">SERVITOR.SERVICE</button>
         </div>
         <div style="font-size: 0.75rem; color: var(--green-ok);">POSIX VALIDATED</div>
       </div>
@@ -804,7 +810,9 @@
     <div class="book-callout">
       <span>📖</span>
       <span>Documented in <strong>Applied Cyber-Occultism</strong> (Module 4: Schematic 5, Page 72).</span>
-      <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank">Order Collector's Edition on Amazon</a>
+      <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener">Amazon Editions</a> ·
+      <a href="https://sirleonarddaragan.substack.com" target="_blank" rel="noopener">Substack</a> ·
+      <a href="https://ko-fi.com/sirleonarddaragan" target="_blank" rel="noopener">☕ Ko-fi</a>
     </div>
     <div>Runtime State: <span style="color: var(--green-ok);">SANDBOXED PRIVILEGE RING 1</span></div>
   </footer>
@@ -1032,10 +1040,11 @@ WantedBy=multi-user.target
       document.getElementById('codeOutput').textContent = cachedOutputs[currentTab];
     }
 
-    function setTab(tab) {
+    function setTab(tab, el) {
       currentTab = tab;
       document.querySelectorAll('.editor-tab').forEach(b => b.classList.remove('active'));
-      event.target.classList.add('active');
+      const btn = el || (typeof event !== 'undefined' && event && event.target);
+      if (btn && btn.classList) btn.classList.add('active');
       document.getElementById('codeOutput').textContent = cachedOutputs[currentTab];
     }
 
@@ -1152,7 +1161,7 @@ WantedBy=multi-user.target
         <button onclick="closeCirModal()" style="background: transparent; border: none; color: #94a3b8; font-size: 1.5rem; cursor: pointer;">&times;</button>
       </div>
       <p style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.6; margin: 0;">
-        <strong>OPERATOR NOTICE:</strong> If you are experiencing cognitive feedback loops, autonomic tachycardia, ritual hyper-fixation, or intrusive intrusive ideation, execute the following three biological hardware interrupts immediately:
+        <strong>OPERATOR NOTICE:</strong> If you are experiencing cognitive feedback loops, autonomic tachycardia, ritual hyper-fixation, or intrusive ideation, execute the following three biological hardware interrupts immediately:
       </p>
       
       <div style="display: flex; flex-direction: column; gap: 12px;">
@@ -1193,8 +1202,8 @@ WantedBy=multi-user.target
       else if (e.key === 'Escape') {
         const cir = document.getElementById('cirModal');
         if (cir) cir.style.display = 'none';
-        const exp = document.getElementById('exportModal');
-        if (exp) exp.style.display = 'none';
+        const sig = document.getElementById('sigkillModal');
+        if (sig) sig.style.display = 'none';
       }
     });
 
@@ -1218,7 +1227,7 @@ WantedBy=multi-user.target
       <div>
         <div class="eco-header-eyebrow">CODEX PRESS // DISTRIBUTED SYSTEMS &amp; ARCHIVE FOLIOS</div>
         <div class="eco-header-title">◈ THE DARAGAN CODEX CONSTELLATION</div>
-        <div class="eco-header-desc">Four sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
+        <div class="eco-header-desc">Five sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
       </div>
       <button class="eco-close-btn" onclick="closeEcosystemModal()" title="Close">&times;</button>
     </div>
@@ -1253,7 +1262,7 @@ WantedBy=multi-user.target
       <!-- Volume 2: The Cybernetic Red Book -->
       <div class="eco-card">
         <div class="eco-card-header">
-          <div class="eco-tag">WESTERN CYBERNETICS // VOL 1</div>
+          <div class="eco-tag">STANDALONE CODEX // HARDCOVER &amp; KINDLE</div>
           <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
         </div>
         <div class="eco-card-title">The Cybernetic Red Book</div>
@@ -1324,6 +1333,32 @@ WantedBy=multi-user.target
           </a>
           <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
             <span>📖</span> Manual
+          </a>
+        </div>
+      </div>
+
+      <!-- Volume 5: Ring -2 Case Files -->
+      <div class="eco-card eco-span-full">
+        <div class="eco-card-header">
+          <div class="eco-tag">RING -2 CASE FILES // SPECIAL MASTER RECEIVERSHIP</div>
+          <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
+        </div>
+        <div class="eco-card-title">Ring -2 Case Files: Default Judgment</div>
+        <div class="eco-card-sub">The Arcane Liquidator — Book 1 &middot; DIFC Special Master Evidence Terminal</div>
+        <p class="eco-card-desc">
+          Interactive forensic litigation runtime implementing the Cairo Concordat of 1923, Mashriqi/Maghribi Abjad covenant verification (&#x2211;=104), 0.100 Hz vagal telemetry replay (38:14 &rarr; 03:22), and the $421.84M Sebas Vance liquidation docket. Case 02 (<em>Paradeplatz &amp; Lake Zurich</em>) is marked Under Development / Coming Soon.
+        </p>
+        <div class="eco-card-pills">
+          <span>DIFC Receivership</span>
+          <span>Abjad &#x2211;=104</span>
+          <span>0.100 Hz Telemetry</span>
+        </div>
+        <div class="eco-card-actions">
+          <a href="https://sirleonarddaragan.github.io/ring-minus-two/" target="_blank" rel="noopener" class="eco-btn-run">
+            <span>⚡</span> DIFC Terminal
+          </a>
+          <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
+            <span>📖</span> Amazon Catalog
           </a>
         </div>
       </div>

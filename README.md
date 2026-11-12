@@ -102,6 +102,18 @@ This software suite is an interactive tool; the comprehensive theoretical proofs
 
 ---
 
+## ◈ THE DARAGAN CODEX CONSTELLATION
+
+| System | Domain & Series | Live Runtime | Companion Edition |
+|---|---|---|---|
+| **Applied Cyber-Occultism** | *Undefined Behavior* · Vol 1 (`Ring -1` Ego/Drivers) | [sirleonarddaragan.github.io/applied-cyber-occultism](https://sirleonarddaragan.github.io/applied-cyber-occultism/) | [Amazon Store](https://www.amazon.com/author/sirleonarddaragan) |
+| **The Cybernetic I-Ching** | *Eastern Cybernetics* · Book 1 (6-Bit State Oracle) | [sirleonarddaragan.github.io/cybernetic-iching](https://sirleonarddaragan.github.io/cybernetic-iching/) | [Print (`B0HBRG2WMV`)](https://www.amazon.com/dp/B0HBRG2WMV) · [Kindle (`B0HKCBMQSK`)](https://www.amazon.com/dp/B0HKCBMQSK) |
+| **The Cybernetic Red Book** | **Standalone Technical Codex** (Jungian Decompilation) | [sirleonarddaragan.github.io/cybernetic-red-book](https://sirleonarddaragan.github.io/cybernetic-red-book/) | [Amazon Codex (`B0HP8N6D8Y`)](https://www.amazon.com/dp/B0HP8N6D8Y) |
+| **The Shadow at Gunner's Hall** | *Gothic Multiverse* · Codex 1849 (EN/ES Dossier) | [sirleonarddaragan.github.io/poe-1849](https://sirleonarddaragan.github.io/poe-1849/) | [Kindle (`B0HN98S77P`)](https://www.amazon.com/dp/B0HN98S77P) |
+| **Ring -2 Case Files** | *The Arcane Liquidator* · Book 1 (`Ring -2` Reality Hypervisor) | [sirleonarddaragan.github.io/ring-minus-two](https://sirleonarddaragan.github.io/ring-minus-two/) | [Amazon Store](https://www.amazon.com/author/sirleonarddaragan) |
+
+---
+
 ## ⚖️ LICENSE & EULA
 
 Distributed under the MIT License. Use of these protocols is subject to the Operational EULA & Clinical Safe-Harbor Notice documented in Module 0.5 of *Applied Cyber-Occultism*. Sovereign Operator UID: `0x00`.

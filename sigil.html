@@ -638,6 +638,12 @@
   .eco-grid {
     grid-template-columns: 1fr;
   }
+  .eco-card.eco-span-full {
+    grid-column: auto;
+  }
+}
+.eco-card.eco-span-full {
+  grid-column: 1 / -1;
 }
 .eco-card {
   background: #0d121f;
@@ -798,12 +804,15 @@
         <div style="font-weight: 700; color: #fff; font-size: 0.95rem;">APPLIED CYBER-OCCULTISM (VOL. 1)</div>
         <div style="font-size: 0.75rem; color: var(--text-dim);">By Sir Leonard Daragan · 190 Pages · Codex Press</div>
       </div>
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px;">
         <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="btn-action" style="border-color: var(--text-amber); color: var(--text-amber);">
           📖 ORDER PHYSICAL MANUAL
         </a>
         <a href="https://sirleonarddaragan.substack.com" target="_blank" rel="noopener" class="btn-action" style="border-color: var(--border-glow); color: var(--text-cyan);">
           📡 CLASSIFIED SUBSTACK
+        </a>
+        <a href="https://ko-fi.com/sirleonarddaragan" target="_blank" rel="noopener" class="btn-action" style="border-color: #13C3FF; color: #7dd3fc;">
+          ☕ FUEL LAB (KO-FI)
         </a>
       </div>
     </div>
@@ -955,7 +964,9 @@
     <div class="book-callout">
       <span>📖</span>
       <span>Documented in <strong>Applied Cyber-Occultism</strong> (Module 3: Schematic 4, Page 48).</span>
-      <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener">Available on Amazon (Paperback / Hardcover / Kindle)</a>
+      <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener">Amazon Editions</a> ·
+      <a href="https://sirleonarddaragan.substack.com" target="_blank" rel="noopener">Substack</a> ·
+      <a href="https://ko-fi.com/sirleonarddaragan" target="_blank" rel="noopener">☕ Ko-fi</a>
     </div>
     <div>System Status: <span style="color: var(--green-ok);">ONLINE (0 ERRORS)</span> · Sovereign UID: 0x00</div>
   </footer>
@@ -1320,24 +1331,30 @@ MEMORY CONTAINER: BOUNDED CIRCULAR ENCLOSURE (RING 0 RUNTIME)`;
     }
 
     // Zero-Dependency Web Audio 60Hz -> 10Hz Acoustic Pulse
+    let sigilAudioCtx = null;
     function playGnosisAudioPulse() {
       try {
-        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
+        if (!sigilAudioCtx) {
+          sigilAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (sigilAudioCtx.state === 'suspended') {
+          sigilAudioCtx.resume();
+        }
+        const osc = sigilAudioCtx.createOscillator();
+        const gain = sigilAudioCtx.createGain();
 
         osc.type = 'sawtooth';
-        osc.frequency.setValueAtTime(65, audioCtx.currentTime); // 65Hz sub-bass ground
-        osc.frequency.exponentialRampToValueAtTime(10, audioCtx.currentTime + 0.35); // Ramp to 10Hz Alpha
+        osc.frequency.setValueAtTime(65, sigilAudioCtx.currentTime); // 65Hz sub-bass ground
+        osc.frequency.exponentialRampToValueAtTime(10, sigilAudioCtx.currentTime + 0.35); // Ramp to 10Hz Alpha
 
-        gain.gain.setValueAtTime(0.35, audioCtx.currentTime);
-        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.35);
+        gain.gain.setValueAtTime(0.35, sigilAudioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, sigilAudioCtx.currentTime + 0.35);
 
         osc.connect(gain);
-        gain.connect(audioCtx.destination);
+        gain.connect(sigilAudioCtx.destination);
 
         osc.start();
-        osc.stop(audioCtx.currentTime + 0.36);
+        osc.stop(sigilAudioCtx.currentTime + 0.36);
       } catch (e) {
         // AudioContext blocked or unsupported; silent fallback
       }
@@ -1513,7 +1530,7 @@ MEMORY CONTAINER: BOUNDED CIRCULAR ENCLOSURE (RING 0 RUNTIME)`;
         <button onclick="closeCirModal()" style="background: transparent; border: none; color: #94a3b8; font-size: 1.5rem; cursor: pointer;">&times;</button>
       </div>
       <p style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.6; margin: 0;">
-        <strong>OPERATOR NOTICE:</strong> If you are experiencing cognitive feedback loops, autonomic tachycardia, ritual hyper-fixation, or intrusive intrusive ideation, execute the following three biological hardware interrupts immediately:
+        <strong>OPERATOR NOTICE:</strong> If you are experiencing cognitive feedback loops, autonomic tachycardia, ritual hyper-fixation, or intrusive ideation, execute the following three biological hardware interrupts immediately:
       </p>
       
       <div style="display: flex; flex-direction: column; gap: 12px;">
@@ -1579,7 +1596,7 @@ MEMORY CONTAINER: BOUNDED CIRCULAR ENCLOSURE (RING 0 RUNTIME)`;
       <div>
         <div class="eco-header-eyebrow">CODEX PRESS // DISTRIBUTED SYSTEMS &amp; ARCHIVE FOLIOS</div>
         <div class="eco-header-title">◈ THE DARAGAN CODEX CONSTELLATION</div>
-        <div class="eco-header-desc">Four sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
+        <div class="eco-header-desc">Five sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
       </div>
       <button class="eco-close-btn" onclick="closeEcosystemModal()" title="Close">&times;</button>
     </div>
@@ -1614,7 +1631,7 @@ MEMORY CONTAINER: BOUNDED CIRCULAR ENCLOSURE (RING 0 RUNTIME)`;
       <!-- Volume 2: The Cybernetic Red Book -->
       <div class="eco-card">
         <div class="eco-card-header">
-          <div class="eco-tag">WESTERN CYBERNETICS // VOL 1</div>
+          <div class="eco-tag">STANDALONE CODEX // HARDCOVER &amp; KINDLE</div>
           <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
         </div>
         <div class="eco-card-title">The Cybernetic Red Book</div>
@@ -1685,6 +1702,32 @@ MEMORY CONTAINER: BOUNDED CIRCULAR ENCLOSURE (RING 0 RUNTIME)`;
           </a>
           <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
             <span>📖</span> Manual
+          </a>
+        </div>
+      </div>
+
+      <!-- Volume 5: Ring -2 Case Files -->
+      <div class="eco-card eco-span-full">
+        <div class="eco-card-header">
+          <div class="eco-tag">RING -2 CASE FILES // SPECIAL MASTER RECEIVERSHIP</div>
+          <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
+        </div>
+        <div class="eco-card-title">Ring -2 Case Files: Default Judgment</div>
+        <div class="eco-card-sub">The Arcane Liquidator — Book 1 &middot; DIFC Special Master Evidence Terminal</div>
+        <p class="eco-card-desc">
+          Interactive forensic litigation runtime implementing the Cairo Concordat of 1923, Mashriqi/Maghribi Abjad covenant verification (&#x2211;=104), 0.100 Hz vagal telemetry replay (38:14 &rarr; 03:22), and the $421.84M Sebas Vance liquidation docket. Case 02 (<em>Paradeplatz &amp; Lake Zurich</em>) is marked Under Development / Coming Soon.
+        </p>
+        <div class="eco-card-pills">
+          <span>DIFC Receivership</span>
+          <span>Abjad &#x2211;=104</span>
+          <span>0.100 Hz Telemetry</span>
+        </div>
+        <div class="eco-card-actions">
+          <a href="https://sirleonarddaragan.github.io/ring-minus-two/" target="_blank" rel="noopener" class="eco-btn-run">
+            <span>⚡</span> DIFC Terminal
+          </a>
+          <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
+            <span>📖</span> Amazon Catalog
           </a>
         </div>
       </div>

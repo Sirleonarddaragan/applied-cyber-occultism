@@ -465,6 +465,12 @@
   .eco-grid {
     grid-template-columns: 1fr;
   }
+  .eco-card.eco-span-full {
+    grid-column: auto;
+  }
+}
+.eco-card.eco-span-full {
+  grid-column: 1 / -1;
 }
 .eco-card {
   background: #0d121f;
@@ -665,8 +671,8 @@
           RESPIRATORY PHASE CALIBRATION RATIO
         </div>
         <div class="ratio-bar">
-          <button class="btn-ratio active" onclick="setRatio('symmetric')">5.0s IN / 5.0s OUT (0.10 Hz)</button>
-          <button class="btn-ratio" onclick="setRatio('clamp')">4.0s IN / 6.0s OUT (VAGAL CLAMP)</button>
+          <button class="btn-ratio active" onclick="setRatio('symmetric', this)">5.0s IN / 5.0s OUT (0.10 Hz)</button>
+          <button class="btn-ratio" onclick="setRatio('clamp', this)">4.0s IN / 6.0s OUT (VAGAL CLAMP)</button>
         </div>
 
         <div class="audio-toggle">
@@ -708,7 +714,7 @@
       </div>
 
       <div style="font-size: 0.75rem; color: var(--text-dim); line-height: 1.6; background: rgba(0,0,0,0.3); padding: 12px; border-radius: 4px; border-left: 2px solid var(--text-amber);">
-        <strong>CLINICAL SAFE-HARBOR ADVISORY (MODULE 1.5):</strong> Resonant frequency breathing triggers immediate parasympathetic dominance via the vagus nerve (Cranial Nerve X). Amygdala threat alarms are silenced, lowering cortisol and establishing the sterile cognitive cleanroom required for ritual operations.
+        <strong>CLINICAL SAFE-HARBOR &amp; SIMULATION NOTICE (MODULE 1.5):</strong> Resonant frequency breathing supports parasympathetic down-regulation via the vagus nerve (Cranial Nerve X). <em>Telemetry values shown (Coherence Index, RSA Amplitude) are modeled pacing estimates — this browser runtime does not read live biometric sensors and is not a medical device.</em>
       </div>
     </section>
   </main>
@@ -718,7 +724,9 @@
     <div class="book-callout">
       <span>📖</span>
       <span>Documented in <strong>Applied Cyber-Occultism</strong> (Module 1.5: Schematic 2, Page 36).</span>
-      <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank">Order Physical Edition on Amazon</a>
+      <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener">Amazon Editions</a> ·
+      <a href="https://sirleonarddaragan.substack.com" target="_blank" rel="noopener">Substack</a> ·
+      <a href="https://ko-fi.com/sirleonarddaragan" target="_blank" rel="noopener">☕ Ko-fi</a>
     </div>
     <div>Wetware Protocol: <span style="color: var(--green-ok);">0.1 Hz PHASE-LOCKED</span></div>
   </footer>
@@ -738,10 +746,11 @@
     let coherence = 35.0;
     let rsa = 20.0;
 
-    function setRatio(type) {
+    function setRatio(type, el) {
       ratioType = type;
       document.querySelectorAll('.btn-ratio').forEach(b => b.classList.remove('active'));
-      event.target.classList.add('active');
+      const btn = el || (typeof event !== 'undefined' && event && event.target);
+      if (btn && btn.classList) btn.classList.add('active');
 
       if (type === 'symmetric') {
         inhaleDuration = 5.0;
@@ -757,6 +766,9 @@
     function initAudio() {
       if (!audioCtx) {
         audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
       }
     }
 
@@ -946,7 +958,7 @@
         <button onclick="closeCirModal()" style="background: transparent; border: none; color: #94a3b8; font-size: 1.5rem; cursor: pointer;">&times;</button>
       </div>
       <p style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.6; margin: 0;">
-        <strong>OPERATOR NOTICE:</strong> If you are experiencing cognitive feedback loops, autonomic tachycardia, ritual hyper-fixation, or intrusive intrusive ideation, execute the following three biological hardware interrupts immediately:
+        <strong>OPERATOR NOTICE:</strong> If you are experiencing cognitive feedback loops, autonomic tachycardia, ritual hyper-fixation, or intrusive ideation, execute the following three biological hardware interrupts immediately:
       </p>
       
       <div style="display: flex; flex-direction: column; gap: 12px;">
@@ -1012,7 +1024,7 @@
       <div>
         <div class="eco-header-eyebrow">CODEX PRESS // DISTRIBUTED SYSTEMS &amp; ARCHIVE FOLIOS</div>
         <div class="eco-header-title">◈ THE DARAGAN CODEX CONSTELLATION</div>
-        <div class="eco-header-desc">Four sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
+        <div class="eco-header-desc">Five sovereign interactive runtimes and companion volumes by Sir Leonard Daragan.</div>
       </div>
       <button class="eco-close-btn" onclick="closeEcosystemModal()" title="Close">&times;</button>
     </div>
@@ -1047,7 +1059,7 @@
       <!-- Volume 2: The Cybernetic Red Book -->
       <div class="eco-card">
         <div class="eco-card-header">
-          <div class="eco-tag">WESTERN CYBERNETICS // VOL 1</div>
+          <div class="eco-tag">STANDALONE CODEX // HARDCOVER &amp; KINDLE</div>
           <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
         </div>
         <div class="eco-card-title">The Cybernetic Red Book</div>
@@ -1118,6 +1130,32 @@
           </a>
           <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
             <span>📖</span> Manual
+          </a>
+        </div>
+      </div>
+
+      <!-- Volume 5: Ring -2 Case Files -->
+      <div class="eco-card eco-span-full">
+        <div class="eco-card-header">
+          <div class="eco-tag">RING -2 CASE FILES // SPECIAL MASTER RECEIVERSHIP</div>
+          <div class="eco-badge-current" style="border-color:#334155; color:#94a3b8; background:transparent;">EXTERNAL RUNTIME</div>
+        </div>
+        <div class="eco-card-title">Ring -2 Case Files: Default Judgment</div>
+        <div class="eco-card-sub">The Arcane Liquidator — Book 1 &middot; DIFC Special Master Evidence Terminal</div>
+        <p class="eco-card-desc">
+          Interactive forensic litigation runtime implementing the Cairo Concordat of 1923, Mashriqi/Maghribi Abjad covenant verification (&#x2211;=104), 0.100 Hz vagal telemetry replay (38:14 &rarr; 03:22), and the $421.84M Sebas Vance liquidation docket. Case 02 (<em>Paradeplatz &amp; Lake Zurich</em>) is marked Under Development / Coming Soon.
+        </p>
+        <div class="eco-card-pills">
+          <span>DIFC Receivership</span>
+          <span>Abjad &#x2211;=104</span>
+          <span>0.100 Hz Telemetry</span>
+        </div>
+        <div class="eco-card-actions">
+          <a href="https://sirleonarddaragan.github.io/ring-minus-two/" target="_blank" rel="noopener" class="eco-btn-run">
+            <span>⚡</span> DIFC Terminal
+          </a>
+          <a href="https://www.amazon.com/author/sirleonarddaragan" target="_blank" rel="noopener" class="eco-btn-book">
+            <span>📖</span> Amazon Catalog
           </a>
         </div>
       </div>
