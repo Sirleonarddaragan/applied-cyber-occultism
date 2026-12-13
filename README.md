@@ -3,7 +3,7 @@
 **Volume 1 of The Undefined Behavior Series** · By **Sir Leonard Daragan** · Codex Press
 
 [![Live Web Suite](https://img.shields.io/badge/Live_Terminal-Online-06b6d4?style=for-the-badge&logo=gnubash&logoColor=white)](https://sirleonarddaragan.github.io/applied-cyber-occultism/)
-[![Amazon Physical Manual](https://img.shields.io/badge/Amazon-Collector's_Editions-f59e0b?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/author/sirleonarddaragan)
+[![Codex Press Edition](https://img.shields.io/badge/Codex_Press-Direct_Editions-d6b260?style=for-the-badge)](https://codexpressbooks.com/books/applied-cyber-occultism/)
 [![Substack Dispatches](https://img.shields.io/badge/Substack-Classified_Dispatches-ff6719?style=for-the-badge&logo=substack&logoColor=white)](https://sirleonarddaragan.substack.com)
 [![Ko-fi Sponsor](https://img.shields.io/badge/Ko--fi-Sponsor_Compute-13C3FF?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/sirleonarddaragan)
 
@@ -95,8 +95,8 @@ This software suite is an interactive tool; the comprehensive theoretical proofs
 * **Title:** *Applied Cyber-Occultism: The Definitive Developer's Guide to Chaos Magick, Belief Compilers, and Metaphysical Botnets*
 * **Author:** Sir Leonard Daragan
 * **Publisher:** Codex Press
-* **Formats:** Hardcover Collector's Edition · Paperback · Kindle eBook
-* **Amazon Store:** [amazon.com/author/sirleonarddaragan](https://www.amazon.com/author/sirleonarddaragan)
+* **Formats:** Paperback Direct Edition ($16.99 on Lulu) · Ebook ($8.50 on Written)
+* **Codex Press Page:** [codexpressbooks.com/books/applied-cyber-occultism/](https://codexpressbooks.com/books/applied-cyber-occultism/)
 * **Substack:** [sirleonarddaragan.substack.com](https://sirleonarddaragan.substack.com)
 * **Ko-fi:** [ko-fi.com/sirleonarddaragan](https://ko-fi.com/sirleonarddaragan)
 
@@ -106,11 +106,11 @@ This software suite is an interactive tool; the comprehensive theoretical proofs
 
 | System | Domain & Series | Live Runtime | Companion Edition |
 |---|---|---|---|
-| **Applied Cyber-Occultism** | *Undefined Behavior* · Vol 1 (`Ring -1` Ego/Drivers) | [sirleonarddaragan.github.io/applied-cyber-occultism](https://sirleonarddaragan.github.io/applied-cyber-occultism/) | [Amazon Store](https://www.amazon.com/author/sirleonarddaragan) |
-| **The Cybernetic I-Ching** | *Eastern Cybernetics* · Book 1 (6-Bit State Oracle) | [sirleonarddaragan.github.io/cybernetic-iching](https://sirleonarddaragan.github.io/cybernetic-iching/) | [Print (`B0HBRG2WMV`)](https://www.amazon.com/dp/B0HBRG2WMV) · [Kindle (`B0HKCBMQSK`)](https://www.amazon.com/dp/B0HKCBMQSK) |
-| **The Cybernetic Red Book** | **Standalone Technical Codex** (Jungian Decompilation) | [sirleonarddaragan.github.io/cybernetic-red-book](https://sirleonarddaragan.github.io/cybernetic-red-book/) | [Amazon Codex (`B0HP8N6D8Y`)](https://www.amazon.com/dp/B0HP8N6D8Y) |
-| **The Shadow at Gunner's Hall** | *Gothic Multiverse* · Codex 1849 (EN/ES Dossier) | [sirleonarddaragan.github.io/poe-1849](https://sirleonarddaragan.github.io/poe-1849/) | [Kindle (`B0HN98S77P`)](https://www.amazon.com/dp/B0HN98S77P) |
-| **Ring -2 Case Files** | *The Arcane Liquidator* · Book 1 (`Ring -2` Reality Hypervisor) | [sirleonarddaragan.github.io/ring-minus-two](https://sirleonarddaragan.github.io/ring-minus-two/) | [Amazon Store](https://www.amazon.com/author/sirleonarddaragan) |
+| **Applied Cyber-Occultism** | *Undefined Behavior* · Vol 1 (`Ring -1` Ego/Drivers) | [sirleonarddaragan.github.io/applied-cyber-occultism](https://sirleonarddaragan.github.io/applied-cyber-occultism/) | [Codex Press](https://codexpressbooks.com/books/applied-cyber-occultism/) |
+| **The Cybernetic I-Ching** | *Eastern Cybernetics* · Book 1 (6-Bit State Oracle) | [sirleonarddaragan.github.io/cybernetic-iching](https://sirleonarddaragan.github.io/cybernetic-iching/) | [Codex Press](https://codexpressbooks.com/books/the-cybernetic-i-ching/) · [Series](https://codexpressbooks.com/books/#eastern-cybernetics) |
+| **The Cybernetic Red Book** | **Standalone Technical Codex** (Jungian Decompilation) | [sirleonarddaragan.github.io/cybernetic-red-book](https://sirleonarddaragan.github.io/cybernetic-red-book/) | [Codex Press](https://codexpressbooks.com/books/the-cybernetic-red-book/) |
+| **The Shadow at Gunner's Hall** | *Gothic Multiverse* · Codex 1849 (EN/ES Dossier) | [sirleonarddaragan.github.io/poe-1849](https://sirleonarddaragan.github.io/poe-1849/) | [Codex Press](https://codexpressbooks.com/books/the-shadow-at-gunners-hall/) |
+| **Ring -2 Case Files** | *The Arcane Liquidator* · Book 1 (`Ring -2` Reality Hypervisor) | [sirleonarddaragan.github.io/ring-minus-two](https://sirleonarddaragan.github.io/ring-minus-two/) | [Codex Press](https://codexpressbooks.com/books/default-judgment/) |
 
 ---
 

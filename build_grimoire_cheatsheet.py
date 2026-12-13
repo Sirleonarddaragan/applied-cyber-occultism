@@ -417,7 +417,7 @@ def build_pdf():
     story.append(Paragraph("<b>8. HARDENED ENTERPRISE COMMUNICATIONS & MONETIZATION CONDUITS</b>", style_sec_title))
     links_data = [
         [
-            Paragraph("<b>AMAZON COLLECTOR'S EDITIONS</b><br/>Hardcover ($24.95) · Paperback ($17.99) · Kindle ($8.99)<br/><code>amazon.com/author/sirleonarddaragan</code>", style_body),
+            Paragraph("<b>CODEX PRESS DIRECT EDITIONS</b><br/>Direct Paperback ($16.99) · Ebook ($8.50)<br/><code>codexpressbooks.com/books/applied-cyber-occultism/</code>", style_body),
             Paragraph("<b>SUBSTACK CLASSIFIED DISPATCHES</b><br/>Zero-day rituals, hypervisor memory dumps.<br/><code>sirleonarddaragan.substack.com</code>", style_body),
             Paragraph("<b>KO-FI COMPUTE SPONSORSHIP</b><br/>Sponsor continuous cluster compute & tooling.<br/><code>ko-fi.com/sirleonarddaragan</code>", style_body)
         ]
